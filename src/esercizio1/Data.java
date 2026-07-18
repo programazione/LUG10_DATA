@@ -13,7 +13,7 @@ public class Data {
 		case 6: System.out.println("Oggi è sabato!"); break;
 		case 7: System.out.println("Oggi è domenica!"); break;
 			
-			default: System.out.println("Il giorno non esiste!");
+			default: System.out.println("Il giorno non esiste.");
 				
 		}
 	}
